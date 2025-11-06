@@ -1,0 +1,240 @@
+/*sayfanın genel hatlarını düzenle*/
+
+body {
+  font-family: Arial, sans-serif;
+  background: #162447;
+  margin: 0;
+  min-height: 100vh;
+}
+/*quiz giriş kutusunu da düzenle*/
+.container,
+.quiz-container,
+.results-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #f68fcd;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #0002;
+  color: #e91e62;
+  border: 2px solid #162447;
+  position: relative;
+}
+/*tüm başlıkları düzenle*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+label,
+th,
+td,
+.error {
+  color: #e91e62 !important;
+}
+/*butonların şrklini  formdaki diğer elemnalaır da düzenle*/
+input,
+button,
+select {
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1.5px solid #162447;
+  color: #162447;
+}
+/*giriş kuutların dü
+zenle*/
+input[type="text"],
+input[type="password"] {
+  display: block;
+  margin-bottom: 16px;
+  width: 220px;
+  padding: 8px;
+  background: #fffbe6;
+  border: 1.5px solid #162447;
+  color: #162447;
+}
+/*buton giriş ve hoveri düzenle*/
+button,
+.expand-btn {
+  background: #162447;
+  color: #e91e62 !important;
+  border: 1.5px solid #162447;
+  border-radius: 6px;
+  padding: 10px 24px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s, color 0.2s;
+}
+button:hover,
+.expand-btn:hover {
+  background: #233866;
+  color: #fff !important;
+}
+/*önceki sonraki butonları ve hoverini düzenle*/
+button.prev-btn,
+button.next-btn,
+.question-nav-btn {
+  background: #e11d48 !important;
+  color: #fff !important;
+  border: 1.5px solid #162447;
+}
+button.prev-btn:hover,
+button.next-btn:hover,
+.question-nav-btn:hover {
+  background: #b91c3a !important;
+  color: #fff !important;
+}
+button.prev-btn:disabled,
+button.next-btn:disabled,
+.question-nav-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+/*hatalar kırmızı*/
+.error {
+  color: #e11d48 !important;
+  margin-bottom: 8px;
+}
+/*soruların şeklini dzüenle*/
+.question {
+  font-size: 20px;
+  margin-bottom: 24px;
+  color: #162447 !important;
+}
+
+#question,
+#questionDetail h2 {
+  color: #162447 !important;
+}
+/*şıkları düzenle*/
+.options label,
+#questionDetail span,
+#questionModal div > div > span {
+  color: #162447 !important;
+}
+
+.options label {
+  display: block;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+/*ileri geri butonların yeri*/
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+/*sayaç düzenle*/
+.timer {
+  position: absolute;
+  top: 24px;
+  right: 40px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #e91e62;
+}
+/*bitir butonu düznle*/
+#finishBtn {
+  margin-top: 32px;
+  padding: 10px 32px;
+  font-size: 16px;
+}
+/*sonuç tablosunu düzenle ve hover unutma*/
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+  background: #f9f9f9;
+  font-size: 16px;
+}
+.results-table th,
+.results-table td {
+  border: 1.5px solid #162447;
+  padding: 10px 14px;
+  text-align: center;
+  background: #fffbe6;
+  color: #e91e62;
+}
+.results-table th {
+  background: #f68fcd;
+  color: #e91e62;
+  font-weight: bold;
+}
+.results-table tr:nth-child(even) {
+  background: #fffbe6;
+}
+.results-table tr:hover {
+  background: #f68fcd;
+}
+/* filtreleme kutularını dzüznle*/
+.filter-row input,
+.filter-row select {
+  border-radius: 6px;
+  border: 1.5px solid #162447;
+  padding: 6px 10px;
+  margin-right: 8px;
+  background: #fffbe6;
+  color: #162447;
+}
+.filter-row {
+  margin-bottom: 18px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+/*kapat butonu*/
+.close-btn {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+  color: #e91e62;
+}
+/*soru detayları kutusnu düzenle*/
+.details {
+  background: #fffbe6;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin-top: 8px;
+  color: #e91e62;
+  box-shadow: 0 2px 8px #e0e7ef;
+  font-size: 15px;
+  border: 1.5px solid #162447;
+}
+
+#questionModal {
+  animation: fadeIn 0.2s;
+  z-index: 9999;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+#questionModal > div {
+  background: #f68fcd;
+  color: #e91e62;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px #0002;
+  border: 1.5px solid #162447;
+}
+#closeModal {
+  color: #e91e62;
+  transition: color 0.2s;
+}
+#closeModal:hover {
+  color: #e11d48;
+}
+/*şık renkleri detay ksmındaki düenle*/
+#questionModal span[style*="background:#c8f7c5"] {
+  font-weight: bold;
+}
+#questionModal span[style*="background:#b3d8fd"] {
+  font-weight: bold;
+}
+#questionModal span[style*="background:#f7c5c5"] {
+  font-weight: bold;
+}

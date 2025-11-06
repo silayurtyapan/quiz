@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quiz Giriş</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--girişte kullanıcı ve şifre alacak bir giriş bloğu oluştur girişler zorunlu olack-->
+    <div class="container" id="loginContainer">
+      <h2>Quiz Giriş</h2>
+      <div class="error" id="errorMsg"></div>
+      <input
+        type="text"
+        id="username"
+        placeholder="Kullanıcı Adı"
+        required
+        autocomplete="off"
+      />
+      <input
+        type="password"
+        id="password"
+        placeholder="Şifre"
+        required
+        autocomplete="off"
+      />
+      <button id="loginBtn">OK</button>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>

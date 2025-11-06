@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quiz Sonuçları</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- sonuçları sıralama kısmı ekle -->
+    <div class="results-container">
+      <h2>Quiz Sonuçları</h2>
+      <div class="filter-row">
+        <input type="text" id="filterInput" placeholder="Kullanıcı ara..." />
+        <select id="sortSelect">
+          <option value="desc">Yüksekten düşüğe</option>
+          <option value="asc">Düşükten yükseğe</option>
+        </select>
+        <span class="close-btn" id="clearFilter" style="display: none"
+          >&times;</span
+        >
+      </div>
+      <!--  tabloda ne olCĞINI DÜZENLE -->
+      <table class="results-table" id="resultsTable">
+        <thead>
+          <tr>
+            <th>Sıra</th>
+            <th>Kullanıcı</th>
+            <th>Puan</th>
+            <th>Süre (sn)</th>
+            <th>Detay</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <script src="results.js"></script>
+  </body>
+</html>
